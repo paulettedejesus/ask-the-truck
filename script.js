@@ -30,6 +30,7 @@ async function askTruck() {
 
     if (!response.ok) {
         statusText.textContent = data.error;
+        return;
     }
 
     answer.textContent = data.reply;
